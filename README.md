@@ -1,6 +1,6 @@
 
 
-# Lab 07: Multi-Source Enterprise Threat Hunting & SOC Investigation (Splunk BOTSv3)
+Multi-Source Enterprise Threat Hunting & SOC Investigation Lab (Splunk BOTSv3)
 
 
 | Field | Details |
